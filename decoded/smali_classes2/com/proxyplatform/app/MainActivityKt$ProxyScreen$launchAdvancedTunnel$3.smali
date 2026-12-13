@@ -342,9 +342,7 @@
 
     invoke-virtual {p1, v0, v1}, Lcom/proxyplatform/app/AdvancedOperationLog;->output(Landroid/content/Context;Ljava/lang/String;)V
 
-    const-wide v10, 0x2710L
-
-    invoke-static {v0, v10}, Lcom/proxyplatform/app/ArenaToast;->showCheckDelayed(Landroid/content/Context;J)V
+    invoke-static {v0}, Lcom/proxyplatform/app/ArenaToast;->showCheckDelayed(Landroid/content/Context;)V
 
 
     .line 1477

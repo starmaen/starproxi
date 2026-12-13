@@ -47,8 +47,8 @@
     return-void
 .end method
 
-.method public static showCheckDelayed(Landroid/content/Context;J)V
-    .locals 3
+.method public static showCheckDelayed(Landroid/content/Context;)V
+    .locals 4
 
     new-instance v0, Lcom/proxyplatform/app/ArenaToast;
 
@@ -66,7 +66,9 @@
 
     invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    invoke-virtual {v1, v0, p1, p2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    const-wide v2, 0x2710L
+
+    invoke-virtual {v1, v0, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
     return-void
 .end method
