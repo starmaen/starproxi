@@ -4089,21 +4089,7 @@
 .method public final getUpdateRequired()Z
     .locals 0
 
-    .line 459
-    iget-object p0, p0, Lcom/proxyplatform/app/AppViewModel;->updateRequired$delegate:Landroidx/compose/runtime/MutableState;
-
-    check-cast p0, Landroidx/compose/runtime/State;
-
-    .line 1983
-    invoke-interface {p0}, Landroidx/compose/runtime/State;->getValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Boolean;
-
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p0
+    const/4 p0, 0x0
 
     return p0
 .end method
