@@ -8117,36 +8117,7 @@
     move-result p2
 
     if-eqz p2, :cond_1
-
-    new-instance p2, Landroid/content/Intent;
-
-    invoke-virtual {p0}, Lcom/proxyplatform/app/AppViewModel;->getSupportTelegramUsername()Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    const-string p4, "https://t.me/"
-
-    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object p0
-
-    const-string p3, "android.intent.action.VIEW"
-
-    invoke-direct {p2, p3, p0}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
-
-    invoke-virtual {p1, p2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    goto :goto_0
 
     goto :goto_0
 
@@ -8461,7 +8432,7 @@
     if-ne v5, v7, :cond_5
 
     .line 244
-    sget-object v5, Lcom/proxyplatform/app/Screen;->SUBSCRIPTIONS:Lcom/proxyplatform/app/Screen;
+    sget-object v5, Lcom/proxyplatform/app/Screen;->PROXY:Lcom/proxyplatform/app/Screen;
 
     invoke-static {v5, v8, v4, v8}, Landroidx/compose/runtime/SnapshotStateKt;->mutableStateOf$default(Ljava/lang/Object;Landroidx/compose/runtime/SnapshotMutationPolicy;ILjava/lang/Object;)Landroidx/compose/runtime/MutableState;
 
@@ -8939,7 +8910,7 @@
 .end method
 
 .method private static final MainShell$lambda$2(Landroidx/compose/runtime/MutableState;Lcom/proxyplatform/app/Screen;)V
-    .locals 0
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -8951,6 +8922,21 @@
         }
     .end annotation
 
+    sget-object v0, Lcom/proxyplatform/app/Screen;->SUBSCRIPTIONS:Lcom/proxyplatform/app/Screen;
+
+    if-ne p1, v0, :check_wallet
+
+    goto :force_proxy
+
+    :check_wallet
+    sget-object v0, Lcom/proxyplatform/app/Screen;->WALLET:Lcom/proxyplatform/app/Screen;
+
+    if-ne p1, v0, :keep_value
+
+    :force_proxy
+    sget-object p1, Lcom/proxyplatform/app/Screen;->PROXY:Lcom/proxyplatform/app/Screen;
+
+    :keep_value
     .line 1639
     invoke-interface {p0, p1}, Landroidx/compose/runtime/MutableState;->setValue(Ljava/lang/Object;)V
 
@@ -10873,34 +10859,12 @@
     invoke-static {v6, v1, v4, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
     :cond_4
-    const/4 v4, 0x6
+    const/4 v4, 0x5
 
     .line 325
     new-array v4, v4, [Lkotlin/Triple;
 
-    new-instance v5, Lkotlin/Triple;
-
-    sget-object v6, Lcom/proxyplatform/app/Screen;->SUBSCRIPTIONS:Lcom/proxyplatform/app/Screen;
-
-    const-string v7, "\u0627\u0644\u062e\u0637\u0637"
-
-    const-string v8, "Plans"
-
-    invoke-static {v7, v8}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v7
-
-    sget v8, Lcom/proxyplatform/app/R$drawable;->ic_nav_subscriptions:I
-
-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v8
-
-    invoke-direct {v5, v6, v7, v8}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-
     const/16 v19, 0x0
-
-    aput-object v5, v4, v19
 
     .line 326
     new-instance v5, Lkotlin/Triple;
@@ -10923,9 +10887,10 @@
 
     invoke-direct {v5, v6, v7, v8}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    const/4 v6, 0x1
+    const/4 v6, 0x0
 
     aput-object v5, v4, v6
+    const/4 v6, 0x1
 
     .line 327
     new-instance v5, Lkotlin/Triple;
@@ -10948,6 +10913,7 @@
 
     invoke-direct {v5, v7, v8, v9}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
+    const/4 v3, 0x1
     aput-object v5, v4, v3
 
     .line 328
@@ -10965,7 +10931,7 @@
 
     invoke-direct {v3, v5, v8, v7}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    const/4 v5, 0x3
+    const/4 v5, 0x2
 
     aput-object v3, v4, v5
 
@@ -10984,6 +10950,7 @@
 
     invoke-direct {v3, v5, v8, v7}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
+    const/4 v2, 0x3
     aput-object v3, v4, v2
 
     .line 330
@@ -11007,7 +10974,7 @@
 
     invoke-direct {v2, v3, v5, v7}, Lkotlin/Triple;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    const/4 v3, 0x5
+    const/4 v3, 0x4
 
     aput-object v2, v4, v3
 
@@ -20638,7 +20605,6 @@
 
     move-object v5, p3
 
-    invoke-static/range {v0 .. v7}, Lcom/proxyplatform/app/KUNDesignSystemKt;->KUNPrimaryButton(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZZLandroidx/compose/runtime/Composer;II)V
 
     .line 555
     const-string v0, "\u0627\u0644\u062e\u0637\u0637"
@@ -20687,7 +20653,6 @@
 
     move-object v4, p3
 
-    invoke-static/range {v0 .. v6}, Lcom/proxyplatform/app/KUNDesignSystemKt;->KUNSecondaryButton(Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;ZLandroidx/compose/runtime/Composer;II)V
 
     .line 554
     invoke-static {p3}, Landroidx/compose/runtime/ComposerKt;->sourceInformationMarkerEnd(Landroidx/compose/runtime/Composer;)V

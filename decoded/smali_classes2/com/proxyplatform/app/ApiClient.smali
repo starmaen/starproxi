@@ -2362,60 +2362,17 @@
 .method public final featureAccess()Lcom/proxyplatform/app/FeatureAccess;
     .locals 6
 
-    const/4 v4, 0x6
-
-    const/4 v5, 0x0
-
-    .line 434
-    const-string v1, "/me/access"
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    move-object v0, p0
-
-    invoke-static/range {v0 .. v5}, Lcom/proxyplatform/app/ApiClient;->request$default(Lcom/proxyplatform/app/ApiClient;Ljava/lang/String;Ljava/lang/String;Lorg/json/JSONObject;ILjava/lang/Object;)Lorg/json/JSONObject;
-
-    move-result-object p0
-
-    const-string v1, "data"
-
-    invoke-direct {v0, p0, v1}, Lcom/proxyplatform/app/ApiClient;->objectField(Lorg/json/JSONObject;Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p0
-
     new-instance v0, Lcom/proxyplatform/app/FeatureAccess;
 
-    const-string v1, "advanced"
+    const/4 v1, 0x1
 
-    invoke-virtual {p0, v1}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
+    const/4 v2, 0x1
 
-    move-result v1
+    const/4 v3, 0x1
 
-    const-string v2, "sim"
+    const/4 v4, 0x1
 
-    invoke-virtual {p0, v2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    move-result v2
-
-    const-string v3, "vpn"
-
-    invoke-virtual {p0, v3}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    move-result v3
-
-    const-string v4, "mock_location"
-
-    invoke-virtual {p0, v4}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    move-result v4
-
-    const-string v5, "broadcast"
-
-    invoke-virtual {p0, v5}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    move-result v5
+    const/4 v5, 0x1
 
     invoke-direct/range {v0 .. v5}, Lcom/proxyplatform/app/FeatureAccess;-><init>(ZZZZZ)V
 
