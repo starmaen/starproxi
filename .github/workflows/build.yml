@@ -39,7 +39,7 @@ jobs:
             -o build/signed \
             --ks release.keystore \
             --ksPass "$KS_PASSWORD" \
-            --keyPass "$KS_PASSWORD" \
+            --ksKeyPass "$KS_PASSWORD" \
             --ksAlias starproxi
           SIGNED=$(ls build/signed/*.apk | head -1)
           mv "$SIGNED" build/starproxi.apk
