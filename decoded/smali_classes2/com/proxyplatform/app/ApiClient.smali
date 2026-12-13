@@ -5639,6 +5639,8 @@
         }
     .end annotation
 
+    :try_start_0
+
     const/4 v4, 0x6
 
     const/4 v5, 0x0
@@ -5810,6 +5812,20 @@
 
     .line 2053
     :cond_0
+    check-cast v1, Ljava/util/List;
+
+    return-object v1
+
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    move-exception v0
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
     check-cast v1, Ljava/util/List;
 
     return-object v1
