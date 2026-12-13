@@ -47,27 +47,6 @@
     return-void
 .end method
 
-.method public static showDelayed(Landroid/content/Context;Ljava/lang/String;JI)V
-    .locals 3
-
-    new-instance v0, Lcom/proxyplatform/app/ArenaToast;
-
-    invoke-direct {v0, p0, p1, p4}, Lcom/proxyplatform/app/ArenaToast;-><init>(Landroid/content/Context;Ljava/lang/String;I)V
-
-    new-instance v1, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    invoke-virtual {v1, v0, p2, p3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    return-void
-.end method
-
-
 .method public static showCheckDelayed(Landroid/content/Context;J)V
     .locals 3
 
