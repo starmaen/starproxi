@@ -1,0 +1,48 @@
+.class public final synthetic Lcom/proxyplatform/app/KUNScreensKt$$ExternalSyntheticLambda4;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function3;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/proxyplatform/app/TopUpRequest;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/proxyplatform/app/TopUpRequest;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/proxyplatform/app/KUNScreensKt$$ExternalSyntheticLambda4;->f$0:Lcom/proxyplatform/app/TopUpRequest;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/proxyplatform/app/KUNScreensKt$$ExternalSyntheticLambda4;->f$0:Lcom/proxyplatform/app/TopUpRequest;
+
+    check-cast p1, Landroidx/compose/foundation/layout/ColumnScope;
+
+    check-cast p2, Landroidx/compose/runtime/Composer;
+
+    check-cast p3, Ljava/lang/Integer;
+
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+
+    move-result p3
+
+    invoke-static {p0, p1, p2, p3}, Lcom/proxyplatform/app/KUNScreensKt;->$r8$lambda$PI_VS_sULRKpvWHgLAezHL2nQ_k(Lcom/proxyplatform/app/TopUpRequest;Landroidx/compose/foundation/layout/ColumnScope;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method

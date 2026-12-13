@@ -1,0 +1,30 @@
+.class public final synthetic Lrikka/hidden/compat/Services$$ExternalSyntheticLambda9;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lrikka/hidden/compat/util/SystemServiceBinder$ServiceCreator;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Landroid/os/IBinder;)Ljava/lang/Object;
+    .locals 0
+
+    .line 0
+    invoke-static {p1}, Lrikka/hidden/compat/Services;->$r8$lambda$8e5jMzfe-720BSX9ubQSiG_hEM8(Landroid/os/IBinder;)Landroid/view/IWindowManager;
+
+    move-result-object p0
+
+    return-object p0
+.end method
