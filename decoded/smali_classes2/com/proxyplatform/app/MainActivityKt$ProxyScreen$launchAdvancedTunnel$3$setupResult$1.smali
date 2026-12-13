@@ -198,7 +198,7 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+    .locals 11
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
@@ -563,6 +563,70 @@
     .line 1470
     :cond_d
     :goto_6
+    # starproxi: route all device traffic through the local proxy using the VPN tun.
+    invoke-static {v0}, Lkotlin/Result;->isSuccess-impl(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_vpn_start_skip
+
+    iget-object v1, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3$setupResult$1;->$context:Landroid/content/Context;
+
+    invoke-static {v1}, Landroid/net/VpnService;->prepare(Landroid/content/Context;)Landroid/content/Intent;
+
+    move-result-object v1
+
+    if-nez v1, :cond_vpn_start_skip
+
+    sget-object v1, Lcom/proxyplatform/app/ProxyLocalService;->Companion:Lcom/proxyplatform/app/ProxyLocalService$Companion;
+
+    iget-object v2, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3$setupResult$1;->$context:Landroid/content/Context;
+
+    invoke-virtual {v1, v2}, Lcom/proxyplatform/app/ProxyLocalService$Companion;->localPort(Landroid/content/Context;)I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    sget-object v1, Lcom/proxyplatform/app/ProxyVpnService;->Companion:Lcom/proxyplatform/app/ProxyVpnService$Companion;
+
+    iget-object v2, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3$setupResult$1;->$context:Landroid/content/Context;
+
+    const-string v3, "socks"
+
+    const-string v4, "127.0.0.1"
+
+    const-string v6, ""
+
+    const-string v7, ""
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x1
+
+    :try_start_vpn
+    invoke-virtual/range {v1 .. v10}, Lcom/proxyplatform/app/ProxyVpnService$Companion;->start(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZ)V
+    :try_end_vpn
+    .catch Ljava/lang/Exception; {:try_start_vpn .. :try_end_vpn} :catch_vpn
+
+    goto :cond_vpn_start_skip
+
+    :catch_vpn
+    move-exception v6
+
+    sget-object v1, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;
+
+    iget-object v2, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3$setupResult$1;->$context:Landroid/content/Context;
+
+    const-string v3, "\u062a\u0639\u0630\u0631 \u062a\u0634\u063a\u064a\u0644 \u0646\u0641\u0642 VPN \u0644\u0644\u0648\u0636\u0639 \u0627\u0644\u0645\u062a\u0642\u062f\u0645. \u062a\u0623\u0643\u062f \u0645\u0646 \u0639\u062f\u0645 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u062a\u0637\u0628\u064a\u0642 VPN \u0622\u062e\u0631."
+
+    invoke-virtual {v1, v2, v3}, Lcom/proxyplatform/app/AdvancedOperationLog;->error(Landroid/content/Context;Ljava/lang/String;)V
+
+    :cond_vpn_start_skip
     invoke-static {v0}, Lkotlin/Result;->box-impl(Ljava/lang/Object;)Lkotlin/Result;
 
     move-result-object p0
