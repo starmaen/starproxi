@@ -2905,9 +2905,9 @@
 
     .line 85
     :cond_0
-    const-string p0, "\u0627\u0641\u062a\u062d \u0625\u0634\u0639\u0627\u0631 Kun cloak \u0644\u0625\u062f\u062e\u0627\u0644 \u0631\u0645\u0632 \u0627\u0644\u0627\u0642\u062a\u0631\u0627\u0646 \u0639\u0646\u062f \u0638\u0647\u0648\u0631\u0647."
+    const-string p0, "\u0627\u0641\u062a\u062d \u0625\u0634\u0639\u0627\u0631 starproxi \u0644\u0625\u062f\u062e\u0627\u0644 \u0631\u0645\u0632 \u0627\u0644\u0627\u0642\u062a\u0631\u0627\u0646 \u0639\u0646\u062f \u0638\u0647\u0648\u0631\u0647."
 
-    const-string p3, "Open the Kun cloak notification to enter the pairing code when it appears."
+    const-string p3, "Open the starproxi notification to enter the pairing code when it appears."
 
     invoke-static {p0, p3}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -9719,9 +9719,9 @@
     if-eqz p0, :cond_3
 
     .line 100
-    const-string p0, "\u0627\u0641\u062a\u062d \u0625\u0634\u0639\u0627\u0631 Kun cloak \u0644\u0625\u062f\u062e\u0627\u0644 \u0631\u0645\u0632 \u0627\u0644\u0627\u0642\u062a\u0631\u0627\u0646 \u0639\u0646\u062f \u0638\u0647\u0648\u0631\u0647."
+    const-string p0, "\u0627\u0641\u062a\u062d \u0625\u0634\u0639\u0627\u0631 starproxi \u0644\u0625\u062f\u062e\u0627\u0644 \u0631\u0645\u0632 \u0627\u0644\u0627\u0642\u062a\u0631\u0627\u0646 \u0639\u0646\u062f \u0638\u0647\u0648\u0631\u0647."
 
-    const-string p1, "Open the Kun cloak notification to enter the pairing code when it appears."
+    const-string p1, "Open the starproxi notification to enter the pairing code when it appears."
 
     invoke-static {p0, p1}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

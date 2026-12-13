@@ -436,9 +436,9 @@
     if-eqz p1, :cond_2
 
     .line 1380
-    const-string v0, "Android \u0644\u0645 \u064a\u0639\u062a\u0645\u062f \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u061b \u0627\u0641\u062a\u062d \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631 \u0648\u0627\u062e\u062a\u0631 Kun cloak."
+    const-string v0, "Android \u0644\u0645 \u064a\u0639\u062a\u0645\u062f \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u061b \u0627\u0641\u062a\u062d \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631 \u0648\u0627\u062e\u062a\u0631 starproxi."
 
-    const-string v4, "Android did not accept the app selection; open Developer options and select Kun cloak."
+    const-string v4, "Android did not accept the app selection; open Developer options and select starproxi."
 
     invoke-static {v0, v4}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

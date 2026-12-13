@@ -1694,9 +1694,9 @@
     .line 329
     new-instance v2, Landroid/app/NotificationChannel;
 
-    const-string v3, "\u0625\u0639\u0644\u0627\u0646\u0627\u062a Kun cloak"
+    const-string v3, "\u0625\u0639\u0644\u0627\u0646\u0627\u062a starproxi"
 
-    const-string v4, "Kun cloak announcements"
+    const-string v4, "starproxi announcements"
 
     invoke-static {v3, v4}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1848,9 +1848,9 @@
 
     if-eqz v7, :cond_5
 
-    const-string v6, "\u0625\u0634\u0639\u0627\u0631 \u0645\u0646 Kun cloak"
+    const-string v6, "\u0625\u0634\u0639\u0627\u0631 \u0645\u0646 starproxi"
 
-    const-string v7, "Kun cloak notification"
+    const-string v7, "starproxi notification"
 
     invoke-static {v6, v7}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

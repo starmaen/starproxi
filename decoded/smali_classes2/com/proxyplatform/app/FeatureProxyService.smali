@@ -283,7 +283,7 @@
     move-result-object p0
 
     .line 159
-    const-string v0, "Kun cloak"
+    const-string v0, "starproxi"
 
     check-cast v0, Ljava/lang/CharSequence;
 

@@ -958,7 +958,7 @@
     :cond_3
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v4, "\u0644\u0645 \u064a\u0642\u0628\u0644 Google Play Services \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a. \u062a\u0623\u0643\u062f \u0623\u0646 Kun cloak \u0647\u0648 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a \u0627\u0644\u0645\u062d\u062f\u062f \u0648\u0623\u0646 \u062e\u062f\u0645\u0627\u062a Google Play \u0645\u0641\u0639\u0651\u0644\u0629 \u0648\u0645\u062d\u062f\u0651\u062b\u0629. "
+    const-string v4, "\u0644\u0645 \u064a\u0642\u0628\u0644 Google Play Services \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a. \u062a\u0623\u0643\u062f \u0623\u0646 starproxi \u0647\u0648 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a \u0627\u0644\u0645\u062d\u062f\u062f \u0648\u0623\u0646 \u062e\u062f\u0645\u0627\u062a Google Play \u0645\u0641\u0639\u0651\u0644\u0629 \u0648\u0645\u062d\u062f\u0651\u062b\u0629. "
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -985,7 +985,7 @@
     :goto_1
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v4, "Google Play Services did not accept the mock location. Make sure Kun cloak is selected as the mock location app and Google Play Services is enabled and up to date. "
+    const-string v4, "Google Play Services did not accept the mock location. Make sure starproxi is selected as the mock location app and Google Play Services is enabled and up to date. "
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

@@ -336,9 +336,9 @@
 
     if-eqz v3, :cond_4
 
-    const-string v3, "\u0644\u0645 \u064a\u062a\u0645 \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0628\u0639\u062f. \u0627\u062e\u062a\u0631 Kun cloak \u062b\u0645 \u0627\u0631\u062c\u0639 \u0625\u0644\u0649 \u0627\u0644\u062a\u0637\u0628\u064a\u0642."
+    const-string v3, "\u0644\u0645 \u064a\u062a\u0645 \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0628\u0639\u062f. \u0627\u062e\u062a\u0631 starproxi \u062b\u0645 \u0627\u0631\u062c\u0639 \u0625\u0644\u0649 \u0627\u0644\u062a\u0637\u0628\u064a\u0642."
 
-    const-string v4, "The app has not been selected yet. Select Kun cloak, then return to the app."
+    const-string v4, "The app has not been selected yet. Select starproxi, then return to the app."
 
     invoke-static {v3, v4}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -442,7 +442,7 @@
 
     .line 1150
     :cond_8
-    const-string v1, "\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u062e\u062a\u064a\u0627\u0631 Kun cloak \u0643\u062a\u0637\u0628\u064a\u0642 \u0645\u0648\u0642\u0639 \u0648\u0647\u0645\u064a"
+    const-string v1, "\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u062e\u062a\u064a\u0627\u0631 starproxi \u0643\u062a\u0637\u0628\u064a\u0642 \u0645\u0648\u0642\u0639 \u0648\u0647\u0645\u064a"
 
     invoke-virtual {p1, p0, v1, v0}, Lcom/proxyplatform/app/AdvancedOperationLog;->exception(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Throwable;)V
 

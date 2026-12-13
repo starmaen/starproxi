@@ -238,7 +238,7 @@
     move-result-object p0
 
     .line 238
-    const-string v0, "Kun cloak"
+    const-string v0, "starproxi"
 
     check-cast v0, Ljava/lang/CharSequence;
 
@@ -697,7 +697,7 @@
     invoke-direct {v1, v2}, Landroid/net/VpnService$Builder;-><init>(Landroid/net/VpnService;)V
 
     .line 125
-    const-string v2, "Kun cloak"
+    const-string v2, "starproxi"
 
     invoke-virtual {v1, v2}, Landroid/net/VpnService$Builder;->setSession(Ljava/lang/String;)Landroid/net/VpnService$Builder;
 

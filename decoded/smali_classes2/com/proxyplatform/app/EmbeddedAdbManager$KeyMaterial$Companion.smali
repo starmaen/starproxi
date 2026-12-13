@@ -100,7 +100,7 @@
     .line 184
     new-instance v1, Lorg/bouncycastle/asn1/x500/X500Name;
 
-    const-string p0, "CN=Kun cloak"
+    const-string p0, "CN=starproxi"
 
     invoke-direct {v1, p0}, Lorg/bouncycastle/asn1/x500/X500Name;-><init>(Ljava/lang/String;)V
 

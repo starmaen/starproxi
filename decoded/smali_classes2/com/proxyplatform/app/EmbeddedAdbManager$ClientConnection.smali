@@ -107,7 +107,7 @@
     .locals 0
 
     .line 133
-    const-string p0, "Kun cloak"
+    const-string p0, "starproxi"
 
     return-object p0
 .end method

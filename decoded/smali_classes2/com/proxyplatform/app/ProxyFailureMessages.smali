@@ -1549,18 +1549,18 @@
     new-instance p1, Lcom/proxyplatform/app/ProxyFailureMessages$Advice;
 
     .line 79
-    const-string v0, "Android \u0644\u0645 \u064a\u0639\u062a\u0645\u062f Kun cloak \u0643\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a."
+    const-string v0, "Android \u0644\u0645 \u064a\u0639\u062a\u0645\u062f starproxi \u0643\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a."
 
-    const-string v1, "Android has not selected Kun cloak as the mock location app."
+    const-string v1, "Android has not selected starproxi as the mock location app."
 
     invoke-static {v0, v1}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     .line 80
-    const-string v1, "\u0627\u0641\u062a\u062d \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631 \u2190 \u0627\u062e\u062a\u064a\u0627\u0631 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a\u060c \u0648\u0627\u062e\u062a\u0631 Kun cloak\u060c \u062b\u0645 \u0627\u0631\u062c\u0639 \u0648\u0623\u0639\u062f \u0627\u0644\u062a\u062d\u0642\u0642."
+    const-string v1, "\u0627\u0641\u062a\u062d \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631 \u2190 \u0627\u062e\u062a\u064a\u0627\u0631 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a\u060c \u0648\u0627\u062e\u062a\u0631 starproxi\u060c \u062b\u0645 \u0627\u0631\u062c\u0639 \u0648\u0623\u0639\u062f \u0627\u0644\u062a\u062d\u0642\u0642."
 
-    const-string v2, "Open Developer options \u2192 Select mock location app, choose Kun cloak, then return and check again."
+    const-string v2, "Open Developer options \u2192 Select mock location app, choose starproxi, then return and check again."
 
     invoke-static {v1, v2}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1613,9 +1613,9 @@
     move-result-object v0
 
     .line 84
-    const-string v1, "\u062a\u0623\u0643\u062f \u0645\u0646 \u0627\u062e\u062a\u064a\u0627\u0631 Kun cloak \u0641\u064a \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631\u060c \u0648\u0645\u0646\u062d \u0625\u0630\u0646 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u062a\u0642\u0631\u064a\u0628\u064a\u060c \u0648\u062a\u062d\u062f\u064a\u062b Google Play Services\u061b \u062b\u0645 \u0623\u0639\u062f \u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a."
+    const-string v1, "\u062a\u0623\u0643\u062f \u0645\u0646 \u0627\u062e\u062a\u064a\u0627\u0631 starproxi \u0641\u064a \u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0637\u0648\u0651\u0631\u060c \u0648\u0645\u0646\u062d \u0625\u0630\u0646 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u062a\u0642\u0631\u064a\u0628\u064a\u060c \u0648\u062a\u062d\u062f\u064a\u062b Google Play Services\u061b \u062b\u0645 \u0623\u0639\u062f \u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u0648\u0647\u0645\u064a."
 
-    const-string v2, "Select Kun cloak in Developer options, grant approximate location permission, and update Google Play Services, then restart mock location."
+    const-string v2, "Select starproxi in Developer options, grant approximate location permission, and update Google Play Services, then restart mock location."
 
     invoke-static {v1, v2}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

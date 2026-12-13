@@ -3473,9 +3473,9 @@
 
     .line 104
     :cond_13
-    const-string v13, "\u0633\u062c\u0651\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u0644\u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0625\u0644\u0649 Kun cloak."
+    const-string v13, "\u0633\u062c\u0651\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u0644\u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0625\u0644\u0649 starproxi."
 
-    const-string v14, "Sign in to continue to Kun cloak."
+    const-string v14, "Sign in to continue to starproxi."
 
     invoke-static {v13, v14}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -4747,7 +4747,7 @@
 
     const v35, 0x30186
 
-    const-string v13, "Kun cloak"
+    const-string v13, "starproxi"
 
     move-object/from16 v34, v6
 
@@ -9837,7 +9837,7 @@
 
     const v25, 0xfffa
 
-    const-string v1, "Kun cloak"
+    const-string v1, "starproxi"
 
     const/4 v2, 0x0
 

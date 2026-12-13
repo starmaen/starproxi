@@ -142,7 +142,7 @@
     const/16 v6, 0x8
 
     .line 93
-    const-string v0, "Kun cloak"
+    const-string v0, "starproxi"
 
     const/4 v3, 0x0
 

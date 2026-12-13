@@ -314,9 +314,9 @@
     move-result-object p1
 
     .line 116
-    const-string v3, "\u0627\u0642\u062a\u0631\u0627\u0646 Kun cloak"
+    const-string v3, "\u0627\u0642\u062a\u0631\u0627\u0646 starproxi"
 
-    const-string v4, "Pair Kun cloak"
+    const-string v4, "Pair starproxi"
 
     invoke-static {v3, v4}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -472,9 +472,9 @@
     move-result-object p0
 
     .line 42
-    const-string p1, "\u0627\u0642\u062a\u0631\u0627\u0646 Kun cloak"
+    const-string p1, "\u0627\u0642\u062a\u0631\u0627\u0646 starproxi"
 
-    const-string v0, "Pair Kun cloak"
+    const-string v0, "Pair starproxi"
 
     invoke-static {p1, v0}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -718,9 +718,9 @@
     move-result-object p3
 
     .line 69
-    const-string v0, "\u062a\u0645 \u0627\u0642\u062a\u0631\u0627\u0646 Kun cloak \u0628\u0646\u062c\u0627\u062d"
+    const-string v0, "\u062a\u0645 \u0627\u0642\u062a\u0631\u0627\u0646 starproxi \u0628\u0646\u062c\u0627\u062d"
 
-    const-string v1, "Kun cloak paired successfully"
+    const-string v1, "starproxi paired successfully"
 
     invoke-static {v0, v1}, Lcom/proxyplatform/app/AppLanguageKt;->tr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
