@@ -241,7 +241,7 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 12
+    .locals 9
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
@@ -342,9 +342,6 @@
 
     invoke-virtual {p1, v0, v1}, Lcom/proxyplatform/app/AdvancedOperationLog;->output(Landroid/content/Context;Ljava/lang/String;)V
 
-    invoke-static {v0}, Lcom/proxyplatform/app/ArenaToast;->showCheckDelayed(Landroid/content/Context;)V
-
-
     .line 1477
     iget-object p1, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3;->$running$delegate:Landroidx/compose/runtime/MutableState;
 
@@ -373,23 +370,6 @@
     const-string v8, "\u0641\u0634\u0644 \u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0645\u062a\u0642\u062f\u0645"
 
     invoke-virtual {v7, v6, v8, v1}, Lcom/proxyplatform/app/AdvancedOperationLog;->exception(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v10, "[diag] advanced failed: "
-
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v9
-
-    invoke-virtual {v9, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object v9
-
-    invoke-static {v6, v9}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
-
 
     .line 1483
     :cond_5
@@ -461,25 +441,6 @@
     check-cast p1, Ljava/lang/Throwable;
 
     if-eqz v2, :cond_7
-
-    iget-object v9, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$launchAdvancedTunnel$3;->$context:Landroid/content/Context;
-
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v11, "[diag] non-critical failed: "
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v10
-
-    invoke-virtual {v10, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object v10
-
-    invoke-static {v9, v10}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
-
 
     .line 1506
     sget-object p1, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;

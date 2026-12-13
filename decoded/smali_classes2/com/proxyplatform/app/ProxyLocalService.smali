@@ -528,16 +528,7 @@
 .end method
 
 .method private final recordError(Ljava/lang/String;)V
-    .locals 11
-
-    new-instance v8, Ljava/lang/StringBuilder;
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-    const-string v9, "[diag] recordError: "
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v8
-    invoke-virtual {v8, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v8
-    invoke-static {p0, v8}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 8
 
     .line 177
     sget-object v0, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;
@@ -1588,19 +1579,7 @@
 .end method
 
 .method private final stopTunnel(Z)V
-    .locals 8
-
-    new-instance v5, Ljava/lang/StringBuilder;
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-    const-string v6, "[diag] stopTunnel(cancel="
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v5
-    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v5
-    const-string v6, ")"
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v5
-    invoke-static {p0, v5}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 5
 
     .line 159
     sget-object v0, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;
