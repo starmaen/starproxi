@@ -1051,7 +1051,7 @@
 .end method
 
 .method public final start-IoAF18A(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-    .locals 16
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1063,6 +1063,10 @@
             "Ljava/lang/Object;"
         }
     .end annotation
+
+    const-string v16, "S1a server.start entered"
+
+    invoke-static/range {v16 .. v16}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     move-object/from16 v0, p0
 

@@ -425,6 +425,10 @@
 
     .line 40
     :goto_4
+    const-string v11, "S7 TetherClient.start returned"
+
+    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
+
     check-cast p1, Ljava/lang/String;
 
     .line 55
@@ -441,6 +445,10 @@
 
     :catchall_0
     move-exception p1
+
+    const-string v11, "S8 start threw"
+
+    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     sget-object v0, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
 

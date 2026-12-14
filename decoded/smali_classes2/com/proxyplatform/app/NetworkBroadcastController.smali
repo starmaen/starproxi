@@ -498,7 +498,7 @@
 
     move-result-object p0
 
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
 
     return-void
 .end method
