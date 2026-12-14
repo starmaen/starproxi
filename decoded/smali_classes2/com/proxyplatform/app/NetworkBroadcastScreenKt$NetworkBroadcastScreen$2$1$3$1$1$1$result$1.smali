@@ -215,10 +215,6 @@
     :cond_2
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
-    const-string p1, "S3 start/stop button pressed"
-
-    invoke-static {p1}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
-
     .line 167
     iget-boolean p1, p0, Lcom/proxyplatform/app/NetworkBroadcastScreenKt$NetworkBroadcastScreen$2$1$3$1$1$1$result$1;->$stopping:Z
 

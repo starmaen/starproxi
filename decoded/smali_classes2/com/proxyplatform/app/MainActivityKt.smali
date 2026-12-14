@@ -22486,35 +22486,6 @@
         }
     .end annotation
 
-    # starproxi: device-wide routing needs the VPN layer; ask for consent first.
-    invoke-static {p0}, Landroid/net/VpnService;->prepare(Landroid/content/Context;)Landroid/content/Intent;
-
-    move-result-object v0
-
-    if-nez v0, :cond_vpn_consent_ok
-
-    sget-object v1, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;
-
-    const-string v2, "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0645\u062a\u0642\u062f\u0645 \u064a\u062d\u062a\u0627\u062c \u0625\u0630\u0646 VPN \u0644\u062a\u0645\u0631\u064a\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0625\u0644\u0649 \u0643\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a. \u0627\u0642\u0628\u0644 \u0637\u0644\u0628 \u0627\u0644\u0646\u0638\u0627\u0645 \u062b\u0645 \u0627\u0636\u063a\u0637 \u0639\u0644\u0649 \u0632\u0631 \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649."
-
-    invoke-virtual {v1, p0, v2}, Lcom/proxyplatform/app/AdvancedOperationLog;->error(Landroid/content/Context;Ljava/lang/String;)V
-
-    const/high16 v1, 0x10000000
-
-    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-
-    const-string v0, "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0645\u062a\u0642\u062f\u0645 \u064a\u062d\u062a\u0627\u062c \u0625\u0630\u0646 VPN \u0644\u062a\u0645\u0631\u064a\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0625\u0644\u0649 \u0643\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a. \u0627\u0642\u0628\u0644 \u0637\u0644\u0628 \u0627\u0644\u0646\u0638\u0627\u0645 \u062b\u0645 \u0627\u0636\u063a\u0637 \u0639\u0644\u0649 \u0632\u0631 \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649."
-
-    move-object/from16 v1, p2
-
-    invoke-static {v1, v0}, Lcom/proxyplatform/app/MainActivityKt;->ProxyScreen$lambda$47(Landroidx/compose/runtime/MutableState;Ljava/lang/String;)V
-
-    return-void
-
-    :cond_vpn_consent_ok
-
     move-object/from16 v9, p2
 
     move-object/from16 v10, p3

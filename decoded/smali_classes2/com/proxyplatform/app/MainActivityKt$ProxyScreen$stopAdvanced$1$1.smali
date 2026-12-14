@@ -306,14 +306,6 @@
     invoke-virtual {p1, v1}, Lcom/proxyplatform/app/ProxyLocalService$Companion;->stop(Landroid/content/Context;)V
 
     .line 1562
-    # starproxi: advanced mode owns a VPN tun too; stop it with the local proxy.
-    sget-object p1, Lcom/proxyplatform/app/ProxyVpnService;->Companion:Lcom/proxyplatform/app/ProxyVpnService$Companion;
-
-    iget-object v1, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$stopAdvanced$1$1;->$context:Landroid/content/Context;
-
-    invoke-virtual {p1, v1}, Lcom/proxyplatform/app/ProxyVpnService$Companion;->stop(Landroid/content/Context;)V
-
-    .line 1562
     iget-object p0, p0, Lcom/proxyplatform/app/MainActivityKt$ProxyScreen$stopAdvanced$1$1;->$running$delegate:Landroidx/compose/runtime/MutableState;
 
     invoke-static {p0, v0}, Lcom/proxyplatform/app/MainActivityKt;->access$ProxyScreen$lambda$35(Landroidx/compose/runtime/MutableState;Z)V

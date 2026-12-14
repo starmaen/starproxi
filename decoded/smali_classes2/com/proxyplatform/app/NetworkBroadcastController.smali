@@ -226,20 +226,6 @@
 
 .method private final appendFailure(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Throwable;)V
     .locals 11
-    new-instance v0, Ljava/lang/StringBuilder;
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-    const-string v1, "[diag] fail "
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    const-string v1, ": "
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-static {p1, v0}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
-
 
     .line 120
     new-instance v0, Lcom/proxyplatform/app/NetworkBroadcastController$$ExternalSyntheticLambda0;
@@ -498,27 +484,13 @@
 
     move-result-object p0
 
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     return-void
 .end method
 
 .method private final appendResult(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 4
-    new-instance v1, Ljava/lang/StringBuilder;
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-    const-string v2, "[diag] result "
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    const-string v2, " -> "
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    invoke-static {p1, v1}, Lcom/proxyplatform/app/ArenaToast;->show(Landroid/content/Context;Ljava/lang/String;)V
-
+    .locals 1
 
     .line 116
     new-instance v0, Ljava/lang/StringBuilder;
@@ -853,7 +825,7 @@
 .end method
 
 .method public final start-gIAlu-s(Landroid/content/Context;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-    .locals 5
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -866,10 +838,6 @@
             "Ljava/lang/Object;"
         }
     .end annotation
-
-    const-string v4, "S4 controller.start entered"
-
-    invoke-static {v4}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     instance-of v0, p2, Lcom/proxyplatform/app/NetworkBroadcastController$start$1;
 

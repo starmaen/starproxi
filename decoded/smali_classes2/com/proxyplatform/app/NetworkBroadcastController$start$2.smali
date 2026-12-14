@@ -187,11 +187,7 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 12
-
-    const-string v11, "S5 start body running"
-
-    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
+    .locals 11
 
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
@@ -385,10 +381,6 @@
 
     .line 50
     :goto_2
-    const-string v11, "S6 calling TetherClient.start"
-
-    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
-
     invoke-static {}, Lcom/proxyplatform/app/NetworkBroadcastController;->access$getTetherClient$p()Ldev/shizzi/TetherClient;
 
     move-result-object v7
@@ -425,10 +417,6 @@
 
     .line 40
     :goto_4
-    const-string v11, "S7 TetherClient.start returned"
-
-    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
-
     check-cast p1, Ljava/lang/String;
 
     .line 55
@@ -445,10 +433,6 @@
 
     :catchall_0
     move-exception p1
-
-    const-string v11, "S8 start threw"
-
-    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     sget-object v0, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
 
