@@ -69,6 +69,8 @@
 
     invoke-virtual {v0, v1}, Lcom/proxyplatform/app/AdvancedOperationLog;->installCrashHandler(Landroid/content/Context;)V
 
+    invoke-static {v1}, Lcom/proxyplatform/app/LogExport;->publish(Landroid/content/Context;)V
+
     .line 12
     sget-object v0, Lcom/proxyplatform/app/AdvancedOperationLog;->INSTANCE:Lcom/proxyplatform/app/AdvancedOperationLog;
 
