@@ -275,7 +275,7 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 11
+    .locals 12
 
     iget-object v0, p0, Lcom/proxyplatform/app/NetworkBroadcastScreenKt$NetworkBroadcastScreen$1$1;->L$0:Ljava/lang/Object;
 
@@ -331,6 +331,10 @@
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
     move p1, v5
+
+    const-string v11, "S2 screen tick"
+
+    invoke-static {v11}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     .line 61
     :goto_0

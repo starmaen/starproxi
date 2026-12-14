@@ -853,7 +853,7 @@
 .end method
 
 .method public final start-gIAlu-s(Landroid/content/Context;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-    .locals 4
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -866,6 +866,10 @@
             "Ljava/lang/Object;"
         }
     .end annotation
+
+    const-string v4, "S4 controller.start entered"
+
+    invoke-static {v4}, Lcom/proxyplatform/app/BroadcastTrace;->t(Ljava/lang/String;)V
 
     instance-of v0, p2, Lcom/proxyplatform/app/NetworkBroadcastController$start$1;
 
